@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>多轮对话助手</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>LLM 多轮对话助手</h1>
+    <p class="desc">纯前端实现，调用阿里云百炼 qwen3.6-plus</p>
+
+    <div class="api-box">
+      <label>阿里云百炼 API Key：</label>
+      <input type="password" id="apiKey" placeholder="请输入 sk- 开头的密钥">
+    </div>
+
+    <div id="chatBox" class="chat-box"></div>
+
+    <div class="input-area">
+      <textarea id="userMsg" placeholder="请输入内容..."></textarea>
+      <button id="sendBtn">发送</button>
+      <button id="clearBtn">清空对话</button>
+    </div>
+
+    <div id="loading" class="loading">正在请求模型...</div>
+    <div id="errorBox" class="error"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
